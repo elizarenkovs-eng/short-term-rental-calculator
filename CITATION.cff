@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "При использовании укажите Elizarenko Group, название исследования, год выборки и ссылку на его страницу."
+title: "Калькулятор выплат собственнику при посуточной аренде и исследования портфеля InHome24"
+type: software
+authors:
+  - name: "Elizarenko Group"
+version: "2.1.0"
+keywords:
+  - "посуточная аренда"
+  - "управление недвижимостью"
+  - "short-term rental"
+url: "https://elizarenkovs-eng.github.io/short-term-rental-calculator/"
+repository-code: "https://github.com/elizarenkovs-eng/short-term-rental-calculator"

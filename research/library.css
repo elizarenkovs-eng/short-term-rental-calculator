@@ -1,0 +1,69 @@
+*{box-sizing:border-box}
+:root{color:#1a1a1a;background:#f6f4f0;font:17px/1.58 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+body,h1,h2,h3,figure{margin:0}
+a{color:#725021;text-underline-offset:4px}
+a:hover{text-decoration:underline}
+header{background:#fff;border-bottom:1px solid #e4ded4}
+main,nav,footer{width:min(1040px,93%);margin:auto}
+nav,footer,.between,.next,figcaption,.list a{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+nav{min-height:80px;padding:13px 0;font-size:15px}
+nav a,.hero a,.paper,.list a,.btn{text-decoration:none;font-weight:600}
+.brand{font-size:21px;color:#1a1a1a;letter-spacing:-.7px;margin-right:auto}
+.brand i{display:inline-block;width:7px;height:20px;transform:skewY(-26deg);background:#1a1a1a;box-shadow:10px 0 #725021,20px 0 #725021;margin-right:31px}
+.btn,button{display:inline-block;background:#1a1a1a;color:white;border:0;border-radius:12px;padding:11px 17px;font:600 15px/1.4 Arial,sans-serif;cursor:pointer}
+.hero{margin:34px 0;background:radial-gradient(ellipse at 98% 0,#3b3226,transparent 65%),#0e0e0e;color:white;border-radius:26px;padding:clamp(23px,5vw,62px)}
+small{display:block;letter-spacing:1.55px;font-weight:650;font-size:12px;color:#725021}
+.hero small,.hero a{color:#c9a96e}
+.hero p{max-width:680px;color:#e8e3db;margin:22px 0}
+h1{font-size:clamp(32px,5vw,58px);line-height:1.08;letter-spacing:-.038em;margin:19px 0}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.18;letter-spacing:-.032em;margin:38px 0 18px}
+.between h2{margin:0}
+.between{margin:38px 0 18px}
+.between span,.muted,footer,#feedback{font-size:14px;color:#615a54}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.paper{border:1px solid #e4ded4;color:#252525;background:#f7efdf;display:flex;flex-direction:column;padding:30px;border-radius:22px}
+.paper:nth-child(2){background:#f6f4f0;color:#252525}
+.paper strong{font-size:clamp(50px,7vw,74px);letter-spacing:-3px;line-height:1.2;margin-top:22px}
+.paper p{font-weight:400;margin:4px 0 22px}
+.paper h3{margin-top:auto;border-top:1px solid #0e0e0e22;padding-top:18px;font-size:18px;line-height:1.35}
+.list,article{background:white;border-radius:22px;border:1px solid #e4ded4;padding:6px 26px}
+.list a{padding:16px 0;border-bottom:1px solid #eeeae5;flex-wrap:nowrap}
+.list a span{white-space:nowrap}
+.list a:last-child{border:0}
+article{max-width:910px;margin:34px auto;padding:clamp(18px,5vw,58px);overflow-wrap:anywhere}
+article h1{font-size:clamp(30px,4.7vw,47px)}
+article h1+p{font-size:1.13em}
+figure{margin:26px 0}
+figure img,textarea{width:100%;height:auto}
+figcaption{font-size:14px}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.4;font-variant-numeric:tabular-nums}
+th,td{padding:11px 8px;text-align:left;border-bottom:1px solid #e4ded4}
+th{background:#f7efdf}
+td[align=right]{white-space:nowrap}
+[align=right]{text-align:right}
+aside{padding:24px;background:#f7efdf;border-radius:16px;margin:32px 0}
+li+li{margin-top:8px}
+footer{padding:32px 0 54px}
+footer span{max-width:630px}
+@media(max-width:680px){
+ :root{font-size:16px}
+ .grid{grid-template-columns:1fr}
+ nav{gap:10px}
+ .brand{width:100%}
+ .paper,.list{padding:18px}
+ .list{padding-block:3px}
+ article,.hero{margin:18px 0}
+ td,th{padding:8px 5px;font-size:13px}
+}
+@media print{header,button,.next,footer{display:none}article{padding:0;border:0}.scroll{overflow:visible}figure,table,aside{break-inside:avoid}body{background:white}}
+header{background:#0e0e0e;border-bottom:1px solid #c9a96e}
+nav a,.hero a{color:#f0e0c0}
+nav .btn{color:#0e0e0e;background:#c9a96e}
+.brand img{width:111px;height:auto;display:block}
+h1,h2,.paper strong{font-family:Georgia,"Times New Roman",serif;font-weight:500}
+.paper:nth-child(2){background:#252525;color:#fff}
+.paper:nth-child(2) small,.paper:nth-child(2) strong{color:#f0cf93}
+.paper:nth-child(2) h3{border-color:#ffffff30}
+.hero small{color:#f0cf93}
+@media(max-width:680px){nav{gap:6px;flex-wrap:nowrap}nav .brand{width:auto}nav .brand img{width:80px}nav a,nav .btn{font-size:12px;padding:7px 3px}}
